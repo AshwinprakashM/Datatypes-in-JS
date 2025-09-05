@@ -1,0 +1,76 @@
+                                Data types in JavaScript
+
+Define Data type:
+=>A data type defines the kind of value a variable can hold and how it can be used.
+=>Every value in JavaScript has a specific type.
+=>This type determines what operations can be performed on the value and how it's stored.
+=>data types are broadly categorized into two categories — primitive data types and non-primitive data types.
+=>There are 9 major data types in JavaScript: number, string, boolean, null, undefined, bigInt, symbol, object and Arrays.
+
+Primitive data types:
+=>Primitive data types are basic data types that represent a single value.
+=>These are immutable (cannot be changed) and stored directly in memory.
+=>There are 7 primitive data types: number, string, undefined, null, boolean, symbol and bigInt.
+
+1. Number data type:
+The number data type represents numerical values, which can be integers, decimals or floating-point numbers. Numbers can be manipulated using various mathematical operations.
+
+Examples:      var num = 10;
+               var float = 3.14;
+
+2. String data type:
+A string is a sequence of characters enclosed in single or double quotes. It represents text values and can be manipulated using various string methods. When adding a number and a string, JavaScript will treat the number as a string.
+
+Examples:      var message = “Hello World”;
+
+3. Undefined data type:
+When a variable is declared but not assigned a value, its value is undefined. Undefined is also a data type in JavaScript that represents the absence of a value.
+
+Examples:      var x;
+               console.log(x); // Output: undefined
+
+4. Null data type:
+The null data type represents the intentional absence of any object value. It is often used to signify that a variable has no value assigned to it.
+
+Examples:      var y = null;
+               console.log(y); // Output: null
+
+5. Boolean data type:
+A boolean represents a logical entity that can have only two values — true or false. Booleans are often used for conditional testing and are typically the result of a comparison operation.
+
+Examples:      var isTrue = true;
+               var isFalse= false;
+
+6. Symbol data type:
+A symbol is a unique and immutable data type introduced in the ES6 version of javascript (ECMAScript 2015). It is used to store an anonymous and unique value. Symbols are typically used as property keys in objects to prevent naming conflicts.
+
+Examples:      var sym1 = Symbol();
+               var sym2 = Symbol('foo');
+
+7. BigInt data type:
+BigInt is a relatively new data type introduced in ECMAScript 2020. It is used to represent integers larger than the maximum value that can be represented by the number data type. BigInts are represented by appending “n” to the end of an integer literal.
+
+Examples:      var bigNum = 9007199254740991n;
+
+
+Non-primitive data types:
+Non-primitive data types, also known as reference types, are objects and derived data types. They can store collections of values or more complex entities. The two key non-primitive data types in JavaScript are: Object and Arrays.
+
+1. Object data type:
+Objects are a non-primitive data type, which means that they are made up of other primitive and non-primitive data types, such as strings, numbers, arrays, functions, and even other objects. They are used to store collections of data, and can be created using the curly braces {} syntax. Objects can contain key-value pairs, where the keys are strings and the values can be any data type. Objects in JavaScript are similar to real-world objects in that they have properties and methods. Properties are like characteristics of an object, while methods are like actions that an object can perform. For example, a car object might have properties like make, model, and year, and methods like start and stop.
+
+Examples:   var car = {
+ 		    make: "Toyota",
+ 		    model: "Corolla",
+ 		    year: 2022,
+ 		    start: function() {
+   		    console.log("The car has started.");},
+            stop: function() {
+  		    console.log("The car has stopped.");
+            }
+            };
+
+2. Arrays data type:
+Arrays are another common non-primitive data type in JavaScript that are used to store ordered collections of data in a single variable.They can be created using the square brackets [] syntax. Arrays can contain any data type, and the elements are indexed by number starting from 0.
+
+Examples:   var fruits = ["apple", "banana", 14, "orange", null];
